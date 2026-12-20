@@ -663,7 +663,7 @@
         "uuid": "023b8ec8-025c-47f8-a870-fc739c3f206f"
       }
     ],
-    "used_designators": "R14-15",
+    "used_designators": "H1-3,#PWR1-10,#PWR15-17,U1-3,U6-7,R14-15",
     "variants": []
   },
   "sheets": [

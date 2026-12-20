@@ -551,405 +551,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Micro_SD_Card_Det_Hirose_DM3AT"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at -16.51 17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Micro_SD_Card_Det_Hirose_DM3AT"
-				(at 16.51 17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-			)
-			(property "Footprint" ""
-				(at 52.07 17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.hirose.com/product/en/download_file/key_name/DM3/category/Catalog/doc_file_id/49662/?file_category_id=4&item_id=195&is_series=1"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Micro SD Card Socket with card detection pins"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector SD microsd"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "microSD*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Micro_SD_Card_Det_Hirose_DM3AT_0_1"
-				(polyline
-					(pts
-						(xy -8.89 -8.89) (xy -8.89 11.43) (xy -1.27 11.43) (xy 2.54 15.24) (xy 3.81 15.24) (xy 3.81 13.97)
-						(xy 6.35 13.97) (xy 7.62 15.24) (xy 20.32 15.24) (xy 20.32 -8.89) (xy -8.89 -8.89)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -7.62 10.795)
-					(end -5.08 9.525)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 8.255)
-					(end -5.08 6.985)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 5.715)
-					(end -5.08 4.445)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 3.175)
-					(end -5.08 1.905)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 0.635)
-					(end -5.08 -0.635)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 -1.905)
-					(end -5.08 -3.175)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 -4.445)
-					(end -5.08 -5.715)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -7.62 -6.985)
-					(end -5.08 -8.255)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 16.51 15.24) (xy 16.51 16.51) (xy -19.05 16.51) (xy -19.05 -16.51) (xy 16.51 -16.51) (xy 16.51 -8.89)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Micro_SD_Card_Det_Hirose_DM3AT_1_1"
-				(pin bidirectional line
-					(at -22.86 10.16 0)
-					(length 3.81)
-					(name "DAT2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 7.62 0)
-					(length 3.81)
-					(name "DAT3/CD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -22.86 5.08 0)
-					(length 3.81)
-					(name "CMD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -22.86 2.54 0)
-					(length 3.81)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -22.86 0 0)
-					(length 3.81)
-					(name "CLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -22.86 -2.54 0)
-					(length 3.81)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 -5.08 0)
-					(length 3.81)
-					(name "DAT0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -22.86 -7.62 0)
-					(length 3.81)
-					(name "DAT1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -22.86 -12.7 0)
-					(length 3.81)
-					(name "DET_B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -22.86 -10.16 0)
-					(length 3.81)
-					(name "DET_A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 -12.7 180)
-					(length 3.81)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "SH"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -3640,18 +3241,6 @@
 		(uuid "0e7d4378-51f0-4951-b0c8-cd96f04c2662")
 	)
 	(junction
-		(at 44.45 157.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "11200d03-489c-4902-972c-68bd4dfe1ec0")
-	)
-	(junction
-		(at 62.23 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1d3a7146-a92a-4a24-ab60-9c4a92184933")
-	)
-	(junction
 		(at 148.59 21.59)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3674,12 +3263,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "43cd9ff6-4350-4642-84a9-ef510098898a")
-	)
-	(junction
-		(at 64.77 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "44b8f34b-d56d-4ea1-bb7f-b3d958f6c940")
 	)
 	(junction
 		(at 52.07 113.03)
@@ -3718,22 +3301,10 @@
 		(uuid "a9cec413-e1ec-44f7-8ab0-75d72efe51e3")
 	)
 	(junction
-		(at 44.45 149.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b28495ea-6677-4318-b3df-17934b65e020")
-	)
-	(junction
 		(at 142.24 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b9add70c-3515-4c4c-b463-c3e3c77fff51")
-	)
-	(junction
-		(at 55.88 149.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bfa5673d-542d-413d-af82-f8e75dfe51f6")
 	)
 	(junction
 		(at 142.24 91.44)
@@ -3754,10 +3325,6 @@
 	(no_connect
 		(at 36.83 87.63)
 		(uuid "18286789-709f-4140-b1b7-61865dae4eab")
-	)
-	(no_connect
-		(at 72.39 142.24)
-		(uuid "c949be2f-199e-4cd8-8ee7-a630464d169d")
 	)
 	(wire
 		(pts
@@ -3788,16 +3355,6 @@
 			(type default)
 		)
 		(uuid "0734ab12-dbc1-4f73-98f1-ef59b3490530")
-	)
-	(wire
-		(pts
-			(xy 44.45 149.86) (xy 55.88 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a1caae3-14ab-4b7b-b929-e88374a4575b")
 	)
 	(wire
 		(pts
@@ -3861,16 +3418,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 165.1) (xy 64.77 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "302de1c4-c597-4238-bd7d-a9ccf8547741")
-	)
-	(wire
-		(pts
 			(xy 200.66 76.2) (xy 210.82 76.2)
 		)
 		(stroke
@@ -3908,16 +3455,6 @@
 			(type default)
 		)
 		(uuid "4dc5e864-d45d-4063-8838-44f219671458")
-	)
-	(wire
-		(pts
-			(xy 41.91 157.48) (xy 44.45 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "510d2e2f-cbc6-43d9-a499-cc1130d5f1c5")
 	)
 	(wire
 		(pts
@@ -3961,16 +3498,6 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 157.48) (xy 55.88 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65dcd8f6-3d4d-4535-a208-6989e35c3057")
-	)
-	(wire
-		(pts
 			(xy 52.07 110.49) (xy 52.07 113.03)
 		)
 		(stroke
@@ -3988,26 +3515,6 @@
 			(type default)
 		)
 		(uuid "665d21b8-e1e2-4ef9-883a-8711f3a39d42")
-	)
-	(wire
-		(pts
-			(xy 62.23 144.78) (xy 72.39 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d3a399a-e1f3-443b-8799-584072baa2ee")
-	)
-	(wire
-		(pts
-			(xy 60.96 144.78) (xy 62.23 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e3e8415-b836-4d28-ac07-c10954410edd")
 	)
 	(wire
 		(pts
@@ -4141,16 +3648,6 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 149.86) (xy 44.45 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aeb68f22-3661-4084-8b9c-86b52f79b5df")
-	)
-	(wire
-		(pts
 			(xy 152.4 21.59) (xy 166.37 21.59)
 		)
 		(stroke
@@ -4168,16 +3665,6 @@
 			(type default)
 		)
 		(uuid "c3d71024-cacc-4924-89af-35b533a45b0b")
-	)
-	(wire
-		(pts
-			(xy 64.77 165.1) (xy 72.39 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce09f559-bbc4-4be7-972e-229a6e11b2b2")
 	)
 	(wire
 		(pts
@@ -4281,16 +3768,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 149.86) (xy 72.39 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9f3d1da-48af-4302-a60c-f586edbda3e2")
-	)
-	(wire
-		(pts
 			(xy 234.95 101.6) (xy 234.95 105.41)
 		)
 		(stroke
@@ -4329,40 +3806,6 @@
 		)
 		(uuid "f627ac3a-f7ec-4bcf-9997-3a531beef719")
 	)
-	(wire
-		(pts
-			(xy 59.69 160.02) (xy 64.77 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f82616df-6713-4b79-bebf-118a5ff0109d")
-	)
-	(global_label "MISO"
-		(shape input)
-		(at 72.39 157.48 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0849d461-f774-4e16-bbab-f8b634de1549")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 64.8086 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "+BATT"
 		(shape output)
 		(at 196.85 54.61 180)
@@ -4376,30 +3819,6 @@
 		(uuid "13f78443-2c03-45df-92cf-9d92c11f4ac8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 187.9986 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape input)
-		(at 72.39 154.94 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1b177060-401e-4eac-92f5-fc5eb8b5cf5f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 65.5343 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4435,54 +3854,6 @@
 			)
 		)
 	)
-	(global_label "GND"
-		(shape input)
-		(at 72.39 162.56 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2b29ec4e-7561-4b93-a0a3-de390cee987f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 65.5343 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "3v3"
-		(shape input)
-		(at 64.77 172.72 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2d517150-25d3-4f26-b9f6-27840d8cf56d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 64.77 179.0918 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "+BATT"
 		(shape input)
 		(at 200.66 83.82 0)
@@ -4496,30 +3867,6 @@
 		(uuid "314e620b-e46e-43ef-9fc2-36a994bd81fb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 209.5114 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape input)
-		(at 115.57 165.1 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "331a8fa1-2e82-4380-afc4-7a64b6a1e99f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 122.4257 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4568,30 +3915,6 @@
 		(uuid "3f47a107-a8c4-46bf-94c4-4529ff20dd06")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 29.1882 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "SCK"
-		(shape input)
-		(at 72.39 152.4 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "431bfc94-d6f5-4fec-9215-e103753f0d8f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 65.6553 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4723,30 +4046,6 @@
 			)
 		)
 	)
-	(global_label "MOSI"
-		(shape input)
-		(at 72.39 147.32 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5781c35e-0f1d-4d09-b750-9e4d58f7f59b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 64.8086 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "SCK"
 		(shape output)
 		(at 83.82 87.63 0)
@@ -4795,30 +4094,6 @@
 			)
 		)
 	)
-	(global_label "GND"
-		(shape input)
-		(at 41.91 157.48 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "79d74039-4f7f-4385-94d9-9276679d6bf9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.0543 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "+BATT"
 		(shape input)
 		(at 224.79 99.06 180)
@@ -4832,30 +4107,6 @@
 		(uuid "7e1709b1-8ca6-4c5f-8c65-2eff168f1972")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 215.9386 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "GPIO44"
-		(shape input)
-		(at 59.69 165.1 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7ed7390a-7522-4767-9e8c-186bf3fe1f64")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 49.8105 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5059,30 +4310,6 @@
 			)
 		)
 	)
-	(global_label "3v3"
-		(shape input)
-		(at 62.23 137.16 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c80e4506-4e3e-41c2-9047-8ea21675df8d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.23 130.7882 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "LED2"
 		(shape output)
 		(at 36.83 72.39 180)
@@ -5128,30 +4355,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "3v3"
-		(shape input)
-		(at 41.91 149.86 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d830c41f-3410-4450-a90f-6bbcf2eec2f9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.5382 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -5216,54 +4419,6 @@
 		(uuid "f6a84814-d1b2-47d4-8689-fe88eb82c869")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 29.1882 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "SD_DATA"
-		(shape input)
-		(at 60.96 144.78 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "fb6f0ccf-9ab9-4ad7-a22b-10b2cf75d3da")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 50.1129 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "3v3"
-		(shape input)
-		(at 59.69 160.02 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ff433807-c317-4656-a448-11d168a076d4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 53.3182 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5427,87 +4582,6 @@
 			(project "MeshNetBoard"
 				(path "/023b8ec8-025c-47f8-a870-fc739c3f206f"
 					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 55.88 153.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "12fe98b0-324d-43b4-9cbc-9b26bf8fe6ed")
-		(property "Reference" "C5"
-			(at 58.928 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10µF"
-			(at 58.928 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 56.8452 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 55.88 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 55.88 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fe6b82bc-5ae5-4b3c-afbc-567568a42e7d")
-		)
-		(pin "1"
-			(uuid "12b8a588-bb57-4b22-bcd1-09057b31c1f3")
-		)
-		(instances
-			(project "MeshNetBoard"
-				(path "/023b8ec8-025c-47f8-a870-fc739c3f206f"
-					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -5993,88 +5067,6 @@
 			(project "MeshNetBoard"
 				(path "/023b8ec8-025c-47f8-a870-fc739c3f206f"
 					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 62.23 140.97 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "33972f91-acf4-47fa-8ff4-4809a891f95b")
-		(property "Reference" "R8"
-			(at 64.77 139.6999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 64.77 142.2399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 60.452 140.97 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 62.23 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 62.23 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "61f00369-0f31-4934-b801-5726b2543361")
-		)
-		(pin "1"
-			(uuid "05576a5c-44eb-4591-aa20-d3fc0b24f88b")
-		)
-		(instances
-			(project "MeshNetBoard"
-				(path "/023b8ec8-025c-47f8-a870-fc739c3f206f"
-					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -6574,113 +5566,6 @@
 			(project "MeshNetBoard"
 				(path "/023b8ec8-025c-47f8-a870-fc739c3f206f"
 					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Micro_SD_Card_Det_Hirose_DM3AT")
-		(at 95.25 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "41f8b4eb-8a95-41d6-986b-91259ed0b4af")
-		(property "Reference" "J3"
-			(at 95.885 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Micro_SD_Card_Det_Hirose_DM3AT"
-			(at 95.885 133.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5"
-			(at 147.32 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.hirose.com/product/en/download_file/key_name/DM3/category/Catalog/doc_file_id/49662/?file_category_id=4&item_id=195&is_series=1"
-			(at 95.25 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Micro SD Card Socket with card detection pins"
-			(at 95.25 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "bfebbf96-893b-4e65-b8a7-7eb4f67d5965")
-		)
-		(pin "6"
-			(uuid "a2804d0a-c2f3-4600-b067-688b7fe51307")
-		)
-		(pin "7"
-			(uuid "305fb64c-8ebc-41dd-87d6-e25180dcc46f")
-		)
-		(pin "8"
-			(uuid "f061f655-6d3f-4921-b5c4-d2dd68594344")
-		)
-		(pin "9"
-			(uuid "feee9dcf-0ca5-4c48-b668-4558193d2737")
-		)
-		(pin "10"
-			(uuid "470a3512-71d7-48c5-bcb6-cb861287c4d4")
-		)
-		(pin "SH"
-			(uuid "ffcaf795-dd6a-46ad-9d81-8436bdf29ddf")
-		)
-		(pin "1"
-			(uuid "fbfffb1a-20ce-41b6-bb1b-045df873ff04")
-		)
-		(pin "2"
-			(uuid "03f244b4-68ef-4d5b-94ca-6fc821e535d7")
-		)
-		(pin "3"
-			(uuid "9a7361ec-08a2-430a-9b5a-5c60b33e4320")
-		)
-		(pin "4"
-			(uuid "cb9857e1-e561-41e2-98df-ce3a12a91720")
-		)
-		(instances
-			(project "MeshNetBoard"
-				(path "/023b8ec8-025c-47f8-a870-fc739c3f206f"
-					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -7997,87 +6882,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 44.45 153.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "92b37679-83fe-4e94-8e4a-40133b443a3c")
-		(property "Reference" "C4"
-			(at 47.244 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 47.244 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 45.4152 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 44.45 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 44.45 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "89ffb072-4378-4c95-9c81-7abce478c6da")
-		)
-		(pin "1"
-			(uuid "a91e43f8-fef6-408e-80cf-db9f4b834526")
-		)
-		(instances
-			(project "MeshNetBoard"
-				(path "/023b8ec8-025c-47f8-a870-fc739c3f206f"
-					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 40.64 120.65 90)
 		(unit 1)
@@ -8476,88 +7280,6 @@
 			(project "MeshNetBoard"
 				(path "/023b8ec8-025c-47f8-a870-fc739c3f206f"
 					(reference "#PWR013")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 64.77 168.91 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a19a0463-0907-4271-8749-83c112282b94")
-		(property "Reference" "R14"
-			(at 67.31 167.6399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 67.31 170.1799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 62.992 168.91 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 64.77 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 64.77 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "412b88dd-7e77-4344-8b3d-10b2374c4a5a")
-		)
-		(pin "1"
-			(uuid "280b31f7-a38a-46c9-9adf-0cdd30daf114")
-		)
-		(instances
-			(project "MeshNetBoard"
-				(path "/023b8ec8-025c-47f8-a870-fc739c3f206f"
-					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -9513,85 +8235,6 @@
 			(project "MeshNetBoard"
 				(path "/023b8ec8-025c-47f8-a870-fc739c3f206f"
 					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 68.58 160.02 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e4504a80-2255-4b12-a779-eac8650401ec")
-		(property "Reference" "R15"
-			(at 63.754 159.004 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 63.754 161.544 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 68.58 158.242 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 68.58 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "056d7413-1055-4a1e-ab85-cfb18e7f09de")
-		)
-		(pin "1"
-			(uuid "ace997f4-0670-426d-a963-3fd0f801d092")
-		)
-		(instances
-			(project "MeshNetBoard"
-				(path "/023b8ec8-025c-47f8-a870-fc739c3f206f"
-					(reference "R15")
 					(unit 1)
 				)
 			)
