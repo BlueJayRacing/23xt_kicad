@@ -3366,7 +3366,7 @@
 		(uuid "7de6f7af-fe26-4f2e-9c93-bba2564c5fec")
 	)
 	(junction
-		(at 242.57 81.28)
+		(at 248.285 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8273cf18-8289-43f6-8383-c44950d9301b")
@@ -3685,7 +3685,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 81.28) (xy 242.57 81.28)
+			(xy 223.52 81.28) (xy 249.555 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3772,16 +3772,6 @@
 			(type default)
 		)
 		(uuid "9bb51498-641b-4a51-b3ac-43f0508025fe")
-	)
-	(wire
-		(pts
-			(xy 243.84 81.28) (xy 242.57 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a76600ac-bdcb-4d3d-91b4-e5ff633bffac")
 	)
 	(wire
 		(pts
@@ -4275,6 +4265,30 @@
 			)
 		)
 	)
+	(global_label "5V_stable"
+		(shape input)
+		(at 228.6 86.36 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "476225d0-87fc-40ee-b25e-f0f95c5af890")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 240.6565 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "HFX_3.3V_5"
 		(shape output)
 		(at 187.96 68.58 180)
@@ -4491,6 +4505,30 @@
 			)
 		)
 	)
+	(global_label "5V_stable"
+		(shape input)
+		(at 243.84 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "921d77af-b35c-4744-a7bb-53555143948c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 255.8965 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "TD+"
 		(shape input)
 		(at 63.5 88.9 270)
@@ -4587,30 +4625,6 @@
 			)
 		)
 	)
-	(global_label "5V"
-		(shape input)
-		(at 228.6 86.36 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cc62d6eb-b5e4-4751-a1c0-afdf60a14de0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 233.8833 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "RD-"
 		(shape output)
 		(at 44.45 43.18 90)
@@ -4637,7 +4651,7 @@
 	)
 	(global_label "3.3V_teensy"
 		(shape input)
-		(at 243.84 81.28 0)
+		(at 249.555 81.28 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4647,7 +4661,7 @@
 		)
 		(uuid "d8041578-5954-4404-a09a-ba8d0582cf54")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 257.9528 81.28 0)
+			(at 263.6678 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4696,30 +4710,6 @@
 		(uuid "e0820a08-4ecf-41b0-a998-5b2fe2baf893")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 237.0884 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "5V_stable"
-		(shape input)
-		(at 243.84 76.2 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e2316785-94d3-4b08-a581-01299631ea7b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 255.8965 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5687,7 +5677,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 242.57 85.09 180)
+		(at 248.285 85.09 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5697,7 +5687,7 @@
 		(dnp no)
 		(uuid "475d5341-6a33-4251-aa27-88b30a137fc2")
 		(property "Reference" "C28"
-			(at 236.22 85.09 0)
+			(at 241.935 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5708,7 +5698,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 236.22 87.63 0)
+			(at 241.935 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5719,7 +5709,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 241.6048 81.28 0)
+			(at 247.3198 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5730,7 +5720,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 242.57 85.09 0)
+			(at 248.285 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5741,7 +5731,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 242.57 85.09 0)
+			(at 248.285 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5752,7 +5742,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 242.57 85.09 0)
+			(at 248.285 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5763,7 +5753,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 242.57 85.09 0)
+			(at 248.285 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5774,7 +5764,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 236.22 85.09 0)
+			(at 241.935 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8284,7 +8274,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDPWR")
-		(at 242.57 88.9 0)
+		(at 248.285 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8294,7 +8284,7 @@
 		(dnp no)
 		(uuid "f0c98fbd-53e0-4794-933f-21c050527764")
 		(property "Reference" "#PWR048"
-			(at 242.57 93.98 0)
+			(at 248.285 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8305,7 +8295,7 @@
 			)
 		)
 		(property "Value" "GNDPWR"
-			(at 242.4431 92.71 0)
+			(at 248.1581 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8316,7 +8306,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 242.57 90.17 0)
+			(at 248.285 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8327,7 +8317,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 242.57 90.17 0)
+			(at 248.285 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8338,7 +8328,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 242.57 88.9 0)
+			(at 248.285 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
