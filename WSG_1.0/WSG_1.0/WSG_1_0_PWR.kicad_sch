@@ -5482,7 +5482,7 @@
 			)
 		)
 	)
-	(global_label "VREF_1V65"
+	(global_label "VREF_SG0"
 		(shape passive)
 		(at 175.26 -19.05 270)
 		(fields_autoplaced yes)
@@ -5494,7 +5494,7 @@
 		)
 		(uuid "18440c5e-1d98-4b7c-9f78-4e4c598ee136")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 175.26 -6.8952 90)
+			(at 175.26 -7.9233 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7350,7 +7350,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "footprints:JST_S2B-PH-K-S_LF__SN_-2pin_male"
+		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal"
 			(at 31.75 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -9846,7 +9846,7 @@
 				)
 			)
 		)
-		(property "Value" "SMAJ5.0A"
+		(property "Value" "SMAJ6.0A"
 			(at 90.17 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)

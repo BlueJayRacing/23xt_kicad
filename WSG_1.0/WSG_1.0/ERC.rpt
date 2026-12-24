@@ -1,31 +1,25 @@
-ERC report (2026-09-14T15:56:24, Encoding UTF8)
-Report includes: Errors, Warnings
+ERC report (2026-12-24T01:09:44, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
-[footprint_link_issues]: Assigned footprint (jst_s2b-ph-k-s_lf__sn_-2pin_male) doesn't match footprint filters (Connector*:*_1x??_*)
-    ; error
-    @(1250 mils, 750 mils): Symbol J4 [Conn_01x02]
-[footprint_link_issues]: Assigned footprint (sot-23) doesn't match footprint filters (SOT23_DIO SOT23_DIO-M SOT23_DIO-L)
-    ; error
-    @(1450 mils, 2050 mils): Symbol MOSFET1 [DMP2035U-7]
 [footprint_link_issues]: Assigned footprint (fuse_1206_3216metric) doesn't match footprint filters (*polyfuse* *PTC*)
     ; error
     @(2450 mils, 850 mils): Symbol F1 [Polyfuse]
 [footprint_link_issues]: Assigned footprint (l_0402_1005metric) doesn't match footprint filters (R_*)
     ; error
-    @(1050 mils, 4200 mils): Symbol FB1 [R]
+    @(1050 mils, 3900 mils): Symbol FB1 [R]
 [footprint_link_issues]: Assigned footprint (ic_tps22916byfpr) doesn't match footprint filters (YFP0004ABAB)
     ; error
-    @(2450 mils, 4400 mils): Symbol U10 [TPS22916BYFPR]
+    @(2450 mils, 4100 mils): Symbol U10 [TPS22916BYFPR]
 [footprint_link_issues]: Assigned footprint (sot-23-5) doesn't match footprint filters (DBV0005A-IPC_A DBV0005A-IPC_B DBV0005A-IPC_C DBV0005A-MFG)
     ; error
     @(9050 mils, 1300 mils): Symbol U9 [PTPS7A2012PDBVR]
 [footprint_link_issues]: Assigned footprint (ic_bq25180ybgr) doesn't match footprint filters (YBG0008-IPC_A YBG0008-IPC_B YBG0008-IPC_C YBG0008-MFG)
     ; error
     @(8550 mils, 5000 mils): Symbol U7 [PQ25180YBGT]
-[footprint_link_issues]: Assigned footprint (pinheader_2x05_p2.00mm_vertical) doesn't match footprint filters (Connector*:*_1x??_*)
+[footprint_link_issues]: Assigned footprint (harwin_gecko_g125-mh11205m4p_2x06_p1.25mm_horizontal) doesn't match footprint filters (Connector*:*_2x??_*)
     ; error
-    @(800 mils, 1450 mils): Symbol J1 [Conn_01x10]
+    @(1100 mils, 1450 mils): Symbol J1 [Conn_02x06_Top_Bottom]
 [footprint_link_issues]: Assigned footprint (sot-23) doesn't match footprint filters (DBZ0003A-IPC_A DBZ0003A-IPC_B DBZ0003A-IPC_C DBZ0003A-MFG)
     ; error
     @(2600 mils, 2500 mils): Symbol U6 [TMP235A2DBZR]
@@ -38,9 +32,6 @@ Report includes: Errors, Warnings
 [footprint_link_issues]: Assigned footprint (vssop-8_3x3mm_p0.65mm) doesn't match footprint filters (DGK8_TEX DGK8_TEX-M DGK8_TEX-L)
     ; error
     @(1550 mils, 7050 mils): Symbol U5 [INA827AIDGK]
-[footprint_link_issues]: Assigned footprint (msop-10_3x3mm_p0.5mm) doesn't match footprint filters (DGS10_TEX DGS10_TEX-M DGS10_TEX-L)
-    ; error
-    @(7850 mils, 1650 mils): Symbol U2 [DAC60501MDGSR]
 [footprint_link_issues]: Assigned footprint (tqfp-32_5x5mm_p0.5mm) doesn't match footprint filters (PBS0032A_N PBS0032A_M PBS0032A_L)
     ; error
     @(8800 mils, 4550 mils): Symbol U1 [ADS131A04IPBS]
@@ -55,10 +46,6 @@ Report includes: Errors, Warnings
     @(4400 mils, 2100 mils): Symbol U15 [ESP32-S3-MINI-1U-N8]
 
 ***** Sheet /WSG_ADC/
-[pin_to_pin]: Pins of type Bidirectional and Power output are connected
-    ; warning
-    @(2600 mils, 1200 mils): Symbol U14 Pin 4 [Bidirectional, Line]
-    @(4450 mils, -1100 mils): Symbol #FLG07 Pin 1 [Power output, Line]
 [pin_to_pin]: Pins of type Unspecified and Passive are connected
     ; warning
     @(1550 mils, 4700 mils): Symbol U3 Pin 2 [RG, Unspecified, Line]
@@ -83,30 +70,18 @@ Report includes: Errors, Warnings
     ; warning
     @(1550 mils, 7250 mils): Symbol U5 Pin 3 [RG, Unspecified, Line]
     @(1300 mils, 7300 mils): Symbol R21 Pin 1 [Passive, Line]
-[pin_to_pin]: Pins of type Unspecified and Power input are connected
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
     ; warning
-    @(7850 mils, 2050 mils): Symbol U2 Pin 5 [SPI2C, Unspecified, Line]
-    @(7850 mils, 1950 mils): Symbol #PWR08 Pin 1 [Power input, Line]
+    @(9400 mils, 2200 mils): Symbol U2 Pin 1 [REF, Bidirectional, Line]
+    @(5000 mils, -250 mils): Symbol #FLG010 Pin 1 [Power output, Line]
 [pin_to_pin]: Pins of type Unspecified and Passive are connected
     ; warning
     @(8000 mils, 5750 mils): Symbol U1 Pin 14 [REFEXT, Unspecified, Line]
     @(10650 mils, 6250 mils): Symbol R27 Pin 2 [Passive, Line]
-[pin_to_pin]: Pins of type Unspecified and Input are connected
-    ; warning
-    @(9850 mils, 1850 mils): Symbol U2 Pin 8 [SDIN/SDA, Unspecified, Line]
-    @(9600 mils, 4450 mils): Symbol U1 Pin 20 [DIN, Input, Line]
 [pin_to_pin]: Pins of type Unspecified and Passive are connected
     ; warning
     @(8000 mils, 6050 mils): Symbol U1 Pin 28 [CAP, Unspecified, Line]
     @(7950 mils, 6050 mils): Symbol C22 Pin 2 [Passive, Line]
-[pin_to_pin]: Pins of type Unspecified and Passive are connected
-    ; warning
-    @(9850 mils, 1950 mils): Symbol U2 Pin 7 [*SYNC/A0, Unspecified, Line]
-    @(3500 mils, 2750 mils): Symbol R58 Pin 2 [Passive, Line]
-[pin_to_pin]: Pins of type Unspecified and Bidirectional are connected
-    ; warning
-    @(9850 mils, 2050 mils): Symbol U2 Pin 6 [SCLK/SCL, Unspecified, Line]
-    @(9600 mils, 4350 mils): Symbol U1 Pin 22 [SCLK, Bidirectional, Line]
 [pin_to_pin]: Pins of type Unspecified and Passive are connected
     ; warning
     @(9600 mils, 3550 mils): Symbol U1 Pin 16 [RESV, Unspecified, Line]
@@ -130,21 +105,6 @@ Report includes: Errors, Warnings
 ***** Sheet /WSG_ESP/
 
 ***** Sheet /WSG_Power-Memory/
-[pin_to_pin]: Pins of type Unspecified and Passive are connected
-    ; warning
-    @(1450 mils, 2050 mils): Symbol MOSFET1 Pin 1 [G, Unspecified, Line]
-    @(1300 mils, 2050 mils): Symbol R5 Pin 2 [Passive, Line]
-[pin_to_pin]: Pins of type Unspecified and Passive are connected
-    ; warning
-    @(1950 mils, 1750 mils): Symbol MOSFET1 Pin 3 [D, Unspecified, Line]
-    @(1050 mils, 750 mils): Symbol J4 Pin 1 [Pin_1, Passive, Line]
-[pin_to_pin]: Pins of type Unspecified and Power output are connected
-    ; warning
-    @(1950 mils, 2350 mils): Symbol MOSFET1 Pin 2 [S, Unspecified, Line]
-    @(3450 mils, -1000 mils): Symbol #FLG04 Pin 1 [Power output, Line]
-[single_global_label]: Global label only appears once in the schematic
-    ; warning
-    @(1600 mils, 4200 mils): Global Label '3V3_F'
 [single_global_label]: Global label only appears once in the schematic
     ; warning
     @(6250 mils, 0 mils): Global Label 'GND'
@@ -175,7 +135,7 @@ Report includes: Errors, Warnings
     @(10250 mils, 3350 mils): Symbol U11 Pin 7 [~{HOLD}(IO3), Bidirectional, Line]
     @(4050 mils, -350 mils): Symbol #FLG06 Pin 1 [Power output, Line]
 
- ** ERC messages: 47  Errors 14  Warnings 33
+ ** ERC messages: 36  Errors 11  Warnings 25
 
  ** Ignored checks:
     - Four connection points are joined together
