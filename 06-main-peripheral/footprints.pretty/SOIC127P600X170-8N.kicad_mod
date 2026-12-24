@@ -28,4 +28,15 @@
   (fp_line (start -3.665 2.7) (end 3.665 2.7) (layer F.CrtYd) (width 0.05))
   (fp_line (start -3.665 -2.7) (end -3.665 2.7) (layer F.CrtYd) (width 0.05))
   (fp_line (start 3.665 -2.7) (end 3.665 2.7) (layer F.CrtYd) (width 0.05))
+  (model "${KIPRJMOD}/models/DMN3018SSD-13.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz -90 0 0)
+    )
+  )
 )

@@ -26,4 +26,15 @@
   (fp_line (start 3.555 -2.0625) (end -3.555 -2.0625) (layer F.CrtYd) (width 0.05))
   (fp_circle (center -4.305 0.0) (end -4.205 0.0) (layer F.SilkS) (width 0.2))
   (fp_circle (center -4.305 0.0) (end -4.205 0.0) (layer F.Fab) (width 0.2))
+  (model "${KIPRJMOD}/models/SMBJ6.0CA.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz -90 0 0)
+    )
+  )
 )

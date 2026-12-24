@@ -234,7 +234,7 @@
 		(uuid "7c347a70-2499-4dce-ae9d-3da2d9714dcb")
 	)
 	(embedded_fonts no)
-	(model ":BJR_KICAD:21xt/00-3dmodels/T4041017041-000.stp"
+	(model "${KIPRJMOD}/models/T4041017041-000.stp"
 		(offset
 			(xyz -1.7 0.56 15.25)
 		)

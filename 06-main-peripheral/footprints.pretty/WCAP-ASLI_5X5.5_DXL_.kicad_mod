@@ -49,4 +49,15 @@
       (xy 1.8 -2.95)
     ) (layer F.CrtYd) (width 0.1)
   )
+  (model "${KIPRJMOD}/models/WCAP-ASLI_5X5.5.step"
+    (offset
+      (xyz 0 0 0.65)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
 )

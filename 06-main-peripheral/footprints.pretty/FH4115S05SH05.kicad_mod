@@ -428,9 +428,9 @@
 		(uuid "b0c6b367-a83e-4e8d-9e72-66555bdcd7c8")
 	)
 	(embedded_fonts no)
-	(model "FH41-15S-0.5SH_05_.stp"
+	(model "${KIPRJMOD}/models/FH41-15S-0.5SH_05_.stp"
 		(offset
-			(xyz 0 0 0)
+			(xyz -5.75 2.587 0)
 		)
 		(scale
 			(xyz 1 1 1)
