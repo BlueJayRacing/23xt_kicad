@@ -1,13 +1,13 @@
 {
   "board": {
-    "active_layer": 2,
+    "active_layer": 31,
     "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [],
     "hidden_nets": [
       "VBUS"
     ],
-    "high_contrast_mode": 1,
+    "high_contrast_mode": 0,
     "net_color_mode": 1,
     "opacity": {
       "images": 0.6,
@@ -51,12 +51,10 @@
       "drc_exclusions",
       "locked_item_shadows",
       "conflict_shadows",
-      "shapes",
-      "board_outline_area",
-      "ly_points"
+      "shapes"
     ],
-    "visible_layers": "00000000_00000000_55557fd5_ff5f55ef",
-    "zone_display_mode": 1
+    "visible_layers": "ffffffff_ffffffff_fffffff5_fffdffff",
+    "zone_display_mode": 0
   },
   "git": {
     "integration_disabled": false,
